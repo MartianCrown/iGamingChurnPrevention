@@ -1,6 +1,19 @@
+Scope :- 
+Based on Historical Data (generated mimicing iGaming user behaviour) this project attempts to classify users based on RFM, Wallet & Wager Behaviour.
+Then using a supervised classification Model, it predicts the churn probability by assigning a churn_probability score.
+
+This allows Marketers to provide personalized & reaction provoking offers and ultimately reduces churn in iGaming Platform.
+
+To convert this into a Real Time AI Strategy : A Real Time API Trigger is required that constantly monitors a user's affinity towards taking action in the app versus churning away.
+A live Churn Probability Metric and its variance can be monitored real time to trigger Real Time Offers. 
+But it is beyond the scope of this Project.
+
+
 Generate Data ( To generate random 3000 iGaming behavior specific data to aid with the Churn Prevention Model )
 Segmentation of Users on generated Data ( K Means Clustering Elbow Method was used. The model assigns a cluster ID (e.g., 0,1,2,3) to each of the 3,000 users. )
- # We will use the non-log Recency (Days_Since_Last_Login) as it's typically less skewed
+
+
+ 
     features = [
         'Days_Since_Last_Login', 
         'total_wagers_log', 
@@ -31,7 +44,5 @@ Churn_Api output will look like :-
 
 
 
-To convert this into a Real Time AI Strategy : A Real Time API Trigger is required that constantly monitors a user's affinity towards taking action in the app versus churning away.
-A live Churn Probability Metric and its variance can be monitored real time to suggest Real Time Offers. 
-But it is beyond the scope of this Project.
+
 
